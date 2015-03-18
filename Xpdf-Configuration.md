@@ -1,1 +1,0 @@
-Xpdf Configuration
