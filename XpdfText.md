@@ -15,10 +15,10 @@
 ## Return Variables
 
 The following variables are returned upon successful completion:
-  text: an n x 1 cell array of cells containing the text data for n 
-      pages. Each cell contains an m x 1 cell array of strings, where m 
-      is the number of lines on that page. Note that pdftotext is 
-      executed with the -table flag.
+
+| Variable | Type | Description |
+|----------|------|-------------|
+| text | _n_&nbsp;x&nbsp;1&nbsp;cell&nbsp;array | Text data for _n_ pages. Each cell contains an _m_ x 1 cell array of strings, where _m_ is the number of lines on that page. Note that `pdftotext` is executed with the `-table` flag, so the lines are optimized for tables. |
 
 ## Example Use
 
