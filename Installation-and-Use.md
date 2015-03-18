@@ -35,3 +35,5 @@ paths = {
     'win'       '../xpdfbin-win-3.04/bin64'
 };
 ```
+
+`XpdfWhich()` will loop incrementally through each entry in the `paths` variable until the operating system descriptor matches and the given command is found within the path provided and return the first match.
