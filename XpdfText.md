@@ -8,11 +8,9 @@
 
 ## Input Variables
 
-The following variables are required for proper execution: 
-  varargin: cell array of strings containing the full or PDF file name. 
-      The name can be provided either as a single string (in varargin{1})
-      containing the path and file, or as separate strings.  If separate 
-      strings are provided, they are concatenated using fullfile()
+| Variable | Type | Description |
+|----------|------|-------------|
+| varargin | cell&nbsp;array&nbsp;of&nbsp;strings | The full PDF file name.  The name can be provided either as a single string (in `varargin{1}`) containing the path and file, or as separate strings.  If separate strings are provided, they are concatenated using `fullfile()` |
 
 ## Return Variables
 
