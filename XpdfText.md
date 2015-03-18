@@ -1,4 +1,4 @@
-`XpdfText()` returns PDF text by executing the Xpdf pdftotext command. This function acts as a MATLAB wrapper for `pdftotext` and will return a cell array of cells containing the PDF text returned from this Xpdf command. This function was created from pdftotext version 3.04.  
+`XpdfText()` returns PDF text by executing the Xpdf `pdftotext` command. This function acts as a MATLAB wrapper for `pdftotext` and will return a cell array of cells containing the PDF text returned from this Xpdf command. This function was created from pdftotext version 3.04.  
 
 ## Contents
 
