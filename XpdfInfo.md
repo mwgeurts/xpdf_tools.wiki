@@ -1,4 +1,4 @@
-XpdfInfo returns PDF information by executing the Xpdf pdfinfo command. This function acts as a MATLAB wrapper for pdfinfo and will return a structure containing the PDF information returned from this Xpdf command. See below for the information retrieved.  This function was created from pdfinfo version 3.04.
+`XpdfInfo()` returns PDF information by executing the Xpdf pdfinfo command. This function acts as a MATLAB wrapper for `pdfinfo` and will return a structure containing the PDF information returned from this Xpdf command. See below for the information retrieved.  This function was created from pdfinfo version 3.04.
 
 ## Contents
 
