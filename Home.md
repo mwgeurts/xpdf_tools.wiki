@@ -6,8 +6,9 @@ MATLAB is a registered trademark of MathWorks Inc. Xpdf is Copyrighted (1996-201
 
 The following wiki pages contain additional information about this application.  Additional documentation can be found within the source code.
 
-* [[Xpdf Configuration]]: describes how to configure `XpdfWhich()` to find where the Xpdf utilities are installed
-* [[XpdfInfo Use]]: provides information on the use and input/output variables for the `XpdfInfo()` function
-* [[XpdfText Use]]: provides information on the use and input/output variables for the `XpdfText()` function
-* [[XpdfPNG Use]]: provides information on the use and input/output variables for the `XpdfPNG()` function
+* [[Installation and Use]]: details instructions on how to install these extensions, and how to configure `XpdfWhich()` to find where the Xpdf utilities are installed
+ * [[XpdfInfo]]: provides information on the use and input/output variables for the `XpdfInfo()` function
+ * [[XpdfText]]: provides information on the use and input/output variables for the `XpdfText()` function
+ * [[XpdfPNG]]: provides information on the use and input/output variables for the `XpdfPNG()` function
+* [[Troubleshooting]]: describes how to use the `Event()` function to troubleshoot and provides solutions to common problems
 * [[Unit Testing]]: lists the unit test results for the latest release
