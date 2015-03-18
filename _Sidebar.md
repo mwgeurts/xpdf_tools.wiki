@@ -1,10 +1,11 @@
 ###General Information
 
 * [[Home]]
-* [[Xpdf Configuration]]
-* [[XpdfInfo Use]]
-* [[XpdfText Use]]
-* [[XpdfPNG Use]]
+* [[Installation and Use]]
+ * [[XpdfInfo]]
+ * [[XpdfText]]
+ * [[XpdfPNG]]
+* [[Troubleshooting]]
 
 ###For Developers
 
