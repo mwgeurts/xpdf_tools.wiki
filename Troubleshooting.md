@@ -1,3 +1,8 @@
+The following content provides information to help users troubleshoot issues with this application as well as known resolutions to common problems.  If you continue to experience difficulties, contact the [author](mailto:mark.w.geurts@gmail.com) or submit your question or bug to the [Issues Tracker](../issues).
+
+## Contents
+
+* [Event Calling](#event-calling)
 
 ## Event Calling
 
