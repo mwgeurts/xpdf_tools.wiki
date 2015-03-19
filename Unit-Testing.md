@@ -12,16 +12,15 @@ Computation times are documented based on the following system configuration and
 | Specification | Configuration |
 |----|----|
 | Operating System | Mac OS X 10.10.2 |
-| Processor | Intel(R) Core(TM) i5-3427U CPU @ 1.80GHz |
-| Frequency | 1800 MHz |
-| Number of Cores | 2 |
+| Processor | Intel(R) Core(TM) i7-4771 CPU @ 3.50GHz |
+| Frequency | 3500 MHz |
+| Number of Cores | 4 |
 | L2 Cache (per core) | 256 KB |
-| Memory | 4.00 GB (0.09 GB available) |
-| Graphics Card | No compatible GPU device found |
-| Graphics Total Memory | |
-| Graphics Memory Available | |
-| CUDA Version | |
-| MATLAB Version | R2015a |
+| Memory | 15.99 GB (7.77 GB available) |
+| Graphics Card | GeForce GTX 780M |
+| Graphics Memory | 4096 MB (573 MB available) |
+| CUDA Version | 3.0 |
+| MATLAB Version | R2014b |
 
 ## RPC Phantom Test Suite Results
 
