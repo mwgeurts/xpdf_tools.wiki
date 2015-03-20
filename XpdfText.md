@@ -2,27 +2,19 @@
 
 ## Contents
 
-* [Input Variables](#input-variables)
-* [Return Variables](#return-variables)
-* [Example Use](#example-use)
+* [Syntax](#syntax)
+* [Example](#example)
+* [Input Arguments](#input-arguments)
+* [Output Arguments](#output-arguments)
 
-## Input Variables
+## Syntax
 
-| Variable | Type | Description |
-|----------|------|-------------|
-| varargin | cell&nbsp;array&nbsp;of&nbsp;strings | The full PDF file name.  The name can be provided either as a single string (in `varargin{1}`) containing the path and file, or as separate strings.  If separate strings are provided, they are concatenated using `fullfile()` |
+```matlab
+text = XpdfText(filename)
+text = XpdfText(..., filename)
+```
 
-## Return Variables
-
-The following variables are returned upon successful completion:
-
-| Variable | Type | Description |
-|----------|------|-------------|
-| text | _n_&nbsp;x&nbsp;1&nbsp;cell&nbsp;array | Text data for _n_ pages. Each cell contains an _m_ x 1 cell array of strings, where _m_ is the number of lines on that page. Note that `pdftotext` is executed with the `-table` flag, so the lines are optimized for tables. |
-
-## Example Use
-
-Below is an example of how this function is used:
+## Example
 
 ```matlab
 % Retrieve info from test.pdf
@@ -31,3 +23,19 @@ text = XpdfText('/path/to/file/', 'test.pdf');
 % Print the text from the first page
 fprintf('%s\n', text{1}{1:end});
 ```
+
+## Input Arguments
+
+The following variables are required for proper execution: 
+
+| Variable | Type | Description |
+|----------|------|-------------|
+| filename | cell&nbsp;array&nbsp;of&nbsp;strings | The full PDF file name.  The name can be provided either as a single string (in `filename`) containing the path and file, or as separate strings.  If separate strings are provided (in `varargin`), they are concatenated using `fullfile()` |
+
+## Output Arguments
+
+The following variables are returned upon successful completion:
+
+| Variable | Type | Description |
+|----------|------|-------------|
+| text | _n_&nbsp;x&nbsp;1&nbsp;cell&nbsp;array | Text data for _n_ pages. Each cell contains an _m_ x 1 cell array of strings, where _m_ is the number of lines on that page. Note that `pdftotext` is executed with the `-table` flag, so the lines are optimized for tables. |
