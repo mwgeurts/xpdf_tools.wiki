@@ -18,7 +18,7 @@ Xpdf Extensions for MATLAB were developed using version 3.04 (released May 28, 2
 
 These functions were developed to execute on Linux, Macintosh, and Windows (7 or later) systems.  The `isunix`, `ismac`, and `ispc` MATLAB functions are called to determine the operating system type, and `XpdfWhich()` adjusts the path and executable name (on Windows the .exe extension is appended).  
 
-See [[Unit Testing]] for system configuration details on which this function was validated.
+See [[Unit Testing]] for system configuration details on which these functions were validated.
 
 ## Xpdf Configuration
 
