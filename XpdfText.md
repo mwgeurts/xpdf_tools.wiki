@@ -26,15 +26,11 @@ fprintf('%s\n', text{1}{1:end});
 
 ## Input Arguments
 
-The following variables are required for proper execution: 
-
 | Variable | Type | Description |
 |----------|------|-------------|
 | filename | cell&nbsp;array&nbsp;of&nbsp;strings | The full PDF file name.  The name can be provided either as a single string (in `filename`) containing the path and file, or as separate strings.  If separate strings are provided (in `varargin`), they are concatenated using `fullfile()` |
 
 ## Output Arguments
-
-The following variables are returned upon successful completion:
 
 | Variable | Type | Description |
 |----------|------|-------------|
