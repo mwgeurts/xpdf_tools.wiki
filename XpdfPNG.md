@@ -26,8 +26,6 @@ image(images{1});
 
 ## Input Arguments
 
-The following variables are required for proper execution: 
-
 | Variable | Type | Description |
 |----------|------|-------------|
 | filename | cell&nbsp;array&nbsp;of&nbsp;strings | The full PDF file name.  The name can be provided either as a single string (in `filename`) containing the path and file, or as separate strings.  If separate strings are provided (in `varargin`), they are concatenated using `fullfile()` |
