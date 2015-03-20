@@ -2,19 +2,37 @@
 
 ## Contents
 
-* [Input Variables](#input-variables)
-* [Return Variables](#return-variables)
-* [Example Use](#example-use)
+* [Syntax](#syntax)
+* [Example](#example)
+* [Input Arguments](#input-arguments)
+* [Output Arguments](#output-arguments)
 
-## Input Variables
+## Syntax
+
+```matlab
+info = XpdfInfo(filename)
+info = XpdfInfo(..., filename)
+```
+
+## Example
+
+```matlab
+% Retrieve info from test.pdf
+info = XpdfInfo('/path/to/file/', 'test.pdf');
+
+% Print the author
+fprintf('%s\n', info.author);
+```
+
+## Input Arguments
 
 The following variables are required for proper execution: 
 
 | Variable | Type | Description |
 |----------|------|-------------|
-| varargin | cell&nbsp;array&nbsp;of&nbsp;strings | The full PDF file name.  The name can be provided either as a single string (in `varargin{1}`) containing the path and file, or as separate strings.  If separate strings are provided, they are concatenated using `fullfile()` |
+| filename | cell&nbsp;array&nbsp;of&nbsp;strings | The full PDF file name.  The name can be provided either as a single string (in `filename`) containing the path and file, or as separate strings.  If separate strings are provided (in `varargin`), they are concatenated using `fullfile()` |
 
-## Return Variables
+## Output Arguments
 
 The following variables are returned upon successful completion:
 
@@ -47,15 +65,3 @@ The following structure fields are provided in the return variable `info`. More 
 | filesize | int | size of the PDF file, in bytes |
 | optimized | logical | Flag indicating whether the PDF was optimized to reduce file size |
 | version | string | PDF file format version |
-
-## Example Use
-
-Below is an example of how this function is used:
- 
-```matlab
-% Retrieve info from test.pdf
-info = XpdfInfo('/path/to/file/', 'test.pdf');
-
-% Print the author
-fprintf('%s\n', info.author);
-```
