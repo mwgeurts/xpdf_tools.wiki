@@ -1,12 +1,15 @@
-###General Information
+### General Information
 
 * [[Home]]
 * [[Installation and Use]]
- * [[XpdfInfo]]
- * [[XpdfText]]
- * [[XpdfPNG]]
 * [[Troubleshooting]]
 
-###For Developers
+### Functions
+
+* [[XpdfInfo]]
+* [[XpdfText]]
+* [[XpdfPNG]]
+
+### For Developers
 
 * [[Unit Testing]]
